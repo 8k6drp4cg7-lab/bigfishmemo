@@ -99,7 +99,7 @@ h1,.ekran h2{margin:0;font-weight:800;line-height:.95;font-size:54px;font-size:c
 </section>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-{
+(function () { /* blok yerine fonksiyon: Safari 16 blok içindeki sabitleri iç fonksiyonlarda bulamıyor */
 const $ = i => document.getElementById(i);
 /* dil: Türkçe tarayıcıda Türkçe, diğerlerinde İngilizce; giriş ekranından değişir */
 let DIL = /^tr/i.test(navigator.language || '') ? 'tr' : 'en'; try { DIL = localStorage.getItem('buyukbalik-dil') || DIL; } catch (e) {} { const q = /[?&]lang=(tr|en)/.exec(location.search); if (q) DIL = q[1]; }
@@ -1028,7 +1028,7 @@ window.oyun = { cizer, sahne, yavrular, sandiklar, anahtarAg, yenilik: d => { if
 ilerlet(.016);
 requestAnimationFrame(kare);
 }
-}
+})();
 </script>
 </body>
 </html>
